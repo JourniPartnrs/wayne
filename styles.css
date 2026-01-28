@@ -1,0 +1,263 @@
+:root {
+  color-scheme: light;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  --ink: #1b1d24;
+  --muted: #5c6070;
+  --brand: #1f6f8b;
+  --brand-dark: #0c4254;
+  --surface: #f5f7fb;
+  --card: #ffffff;
+  --border: #e1e4ef;
+  --radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.hero {
+  background: linear-gradient(120deg, rgba(31, 111, 139, 0.92), rgba(12, 66, 84, 0.95)),
+    url("https://images.unsplash.com/photo-1462759353907-b2ea5ebd72e6?auto=format&fit=crop&w=1600&q=80")
+      center/cover;
+  color: #fff;
+  padding: 80px 12vw 96px;
+}
+
+.hero-content {
+  max-width: 720px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
+  margin-bottom: 16px;
+}
+
+.subhead {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.quote-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(260px, 1fr);
+  gap: 32px;
+  padding: 48px 12vw 64px;
+}
+
+.builder {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.step {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 28px 32px;
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.04);
+}
+
+.step h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  font-size: 1.25rem;
+}
+
+.field-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.field-grid.two {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.field-grid.three {
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+
+input,
+select,
+textarea {
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  padding: 12px 14px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  background: #fff;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.option-card {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 18px;
+  background: #fbfcff;
+  cursor: pointer;
+}
+
+.option-card input {
+  margin-top: 3px;
+}
+
+.option-card strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.checkbox {
+  margin-top: 14px;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+
+.checkbox input {
+  width: 18px;
+  height: 18px;
+}
+
+.primary,
+.secondary {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 22px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary {
+  background: var(--brand);
+  color: #fff;
+  margin-top: 12px;
+  align-self: flex-start;
+}
+
+.secondary {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+}
+
+.summary {
+  position: sticky;
+  top: 24px;
+  align-self: flex-start;
+}
+
+.summary-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 28px;
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.summary-card h2 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.summary-subhead {
+  margin: 0 0 12px;
+  color: var(--muted);
+}
+
+.price {
+  font-size: 2.2rem;
+  margin: 0 0 18px;
+  color: var(--brand-dark);
+}
+
+.summary-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+  display: grid;
+  gap: 10px;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.summary-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.summary-note {
+  font-size: 0.85rem;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+
+.cta {
+  margin: 0 12vw 64px;
+  background: var(--brand-dark);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 32px 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+@media (max-width: 960px) {
+  .quote-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .summary {
+    position: static;
+  }
+
+  .cta {
+    margin: 0 8vw 48px;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero {
+    padding: 64px 8vw;
+  }
+
+  .quote-shell {
+    padding: 32px 8vw 48px;
+  }
+
+  .step {
+    padding: 24px;
+  }
+}
