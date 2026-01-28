@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wayne Glass & Aluminium | Door & Window Quote Builder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">wayneglassandaluminium.co.za</p>
+        <h1>Design your aluminium door or window and get an instant quote.</h1>
+        <p class="subhead">
+          Follow the guided steps below to configure size, glass, and finishes. Your
+          quote updates in real time so you can request a callback with confidence.
+        </p>
+      </div>
+    </header>
+
+    <main class="quote-shell">
+      <section class="builder">
+        <div class="step">
+          <h2>1. Choose a product</h2>
+          <div class="field-grid">
+            <label class="option-card">
+              <input type="radio" name="productType" value="door" checked />
+              <span>
+                <strong>Aluminium Door</strong>
+                <small>Hinged or sliding configurations.</small>
+              </span>
+            </label>
+            <label class="option-card">
+              <input type="radio" name="productType" value="window" />
+              <span>
+                <strong>Aluminium Window</strong>
+                <small>Casement, sliding, or fixed panels.</small>
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <div class="step">
+          <h2>2. Set dimensions</h2>
+          <div class="field-grid three">
+            <label>
+              Width (mm)
+              <input type="number" id="width" min="600" max="6000" value="1800" />
+            </label>
+            <label>
+              Height (mm)
+              <input type="number" id="height" min="600" max="3000" value="2100" />
+            </label>
+            <label>
+              Quantity
+              <input type="number" id="quantity" min="1" max="20" value="1" />
+            </label>
+          </div>
+        </div>
+
+        <div class="step">
+          <h2>3. Select configuration</h2>
+          <div class="field-grid">
+            <label>
+              Opening style
+              <select id="opening">
+                <option value="hinged">Hinged (swing)</option>
+                <option value="sliding">Sliding</option>
+                <option value="stacker">Stacker (multi-panel)</option>
+                <option value="fixed">Fixed</option>
+              </select>
+            </label>
+            <label>
+              Finish colour
+              <select id="finish">
+                <option value="natural">Natural anodised</option>
+                <option value="charcoal">Charcoal powder coat</option>
+                <option value="white">White powder coat</option>
+                <option value="black">Matt black powder coat</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="step">
+          <h2>4. Glass & hardware</h2>
+          <div class="field-grid">
+            <label>
+              Glass type
+              <select id="glass">
+                <option value="clear">Clear 6.38mm safety glass</option>
+                <option value="tinted">Tinted 6.38mm safety glass</option>
+                <option value="double">Double-glazed performance</option>
+              </select>
+            </label>
+            <label>
+              Hardware upgrade
+              <select id="hardware">
+                <option value="standard">Standard handles + locks</option>
+                <option value="premium">Premium stainless set</option>
+                <option value="smart">Smart lock integration</option>
+              </select>
+            </label>
+          </div>
+          <label class="checkbox">
+            <input type="checkbox" id="installation" />
+            Include installation & sealing service
+          </label>
+        </div>
+
+        <div class="step">
+          <h2>5. Your details</h2>
+          <div class="field-grid two">
+            <label>
+              Full name
+              <input type="text" id="clientName" placeholder="e.g. Thabo Nkosi" />
+            </label>
+            <label>
+              Contact number
+              <input type="tel" id="clientPhone" placeholder="e.g. 082 123 4567" />
+            </label>
+            <label>
+              Email address
+              <input type="email" id="clientEmail" placeholder="you@example.com" />
+            </label>
+            <label>
+              Installation address
+              <input type="text" id="clientAddress" placeholder="Street, City" />
+            </label>
+          </div>
+          <label>
+            Notes or requirements
+            <textarea id="clientNotes" rows="3" placeholder="Tell us about special sizing, balcony access, or timelines."></textarea>
+          </label>
+          <button type="button" class="primary" id="submitQuote">Request this quote</button>
+        </div>
+      </section>
+
+      <aside class="summary" aria-live="polite">
+        <div class="summary-card">
+          <h2>Instant quote</h2>
+          <p class="summary-subhead">
+            Estimated total (VAT incl.)
+          </p>
+          <p class="price" id="quoteTotal">R 0</p>
+          <ul class="summary-list" id="summaryList"></ul>
+          <div class="summary-note">
+            <p>
+              Quotes are indicative and confirmed after a site measure. We’ll respond within
+              1 business day.
+            </p>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <section class="cta">
+      <div>
+        <h2>Need help choosing the right configuration?</h2>
+        <p>Call us on 021 555 1234 or email quotes@wayneglassandaluminium.co.za.</p>
+      </div>
+      <button class="secondary" type="button">Book a free measure</button>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
